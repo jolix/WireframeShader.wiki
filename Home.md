@@ -6,14 +6,14 @@ For feedback and support: contact [jolixmail@gmail.com](mailto:jolixmail@gmail.c
 <br>
 Latest online documentation: https://github.com/jolix/WireframeShader/wiki
 
-* Not supported on DX9, DX11 9.x (WinPhone), OpenGL ES 2.0/3.0/3.1, Metal. <br>
 * Supported on DX11+, OpenGL 3.2+, OpenGL ES 3.1+AEP, PS4/XB1 consoles. <br>
+* Not supported on DX9, DX11 9.x (WinPhone), OpenGL ES 2.0/3.0/3.1, Metal. <br>
 
 # Getting Started
 
 1. Create a new material and select a Wireframe Shader. 
      
-      ![create](http://i.imgur.com/dgcnNCT.png)
+      ![create](http://i.imgur.com/6y0YOIr.png)
 
 2. Apply the material to a Renderer.
 3. Adjust the material properties to your liking.
@@ -32,6 +32,8 @@ Add a [projector](https://docs.unity3d.com/Manual/class-Projector.html) to your 
 
 # Property Documentation
 
+<a href="http://i.imgur.com/xE49wys.png" target="_blank"><img src="http://i.imgur.com/xE49wys.png"/></a>
+
 [**Rendering Mode:**](https://docs.unity3d.com/Manual/StandardShaderMaterialParameterRenderingMode.html) This allows you to choose whether the object uses transparency, and if so, which type of blending mode to use.
 
 **Alpha Cutoff:** Threshold for alpha cutoff when choosing a Cutout rendering mode.
@@ -39,8 +41,6 @@ Add a [projector](https://docs.unity3d.com/Manual/class-Projector.html) to your 
 **Two-Sided:** Render the wireframe on both triangle faces.
 
 ### - Wireframe -
-
-<a href="http://i.imgur.com/6jqLCIt.png" target="_blank"><img src="http://i.imgur.com/6jqLCIt.png" width=300/></a>
 
 Property | Description
 :---|:---
