@@ -103,7 +103,7 @@ Use Slider Limits | Enable or disable property sliders where appropriate. This e
 Cull Mode | Backface culling mode.
 ZWrite | Controls whether pixels from this material are written to the depth buffer. This option resets when changing the render mode.
 
-#Refunds
+# Refunds
 
 Refunds are possible within 14 days of purchasing the asset. Please contact jolixmail@gmail.com with your invoice number.
 
