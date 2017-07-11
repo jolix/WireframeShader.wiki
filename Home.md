@@ -35,6 +35,7 @@ Add a [projector](https://docs.unity3d.com/Manual/class-Projector.html) to your 
 [**Rendering Mode:**](https://docs.unity3d.com/Manual/StandardShaderMaterialParameterRenderingMode.html) This allows you to choose whether the object uses transparency, and if so, which type of blending mode to use.
 
 **Alpha Cutoff:** Threshold for alpha cutoff when choosing a Cutout rendering mode.
+
 **Two-Sided:** Render the wireframe on both triangle faces.
 
 ### - Wireframe -
