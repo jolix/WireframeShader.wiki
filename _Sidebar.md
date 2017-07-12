@@ -1,6 +1,7 @@
 **Table of Contents**
 * [Getting Started](https://github.com/jolix/WireframeShader/wiki#getting-started)
   * [Unlit](https://github.com/jolix/WireframeShader/wiki#unlit)
+  * [Bumped Diffuse](https://github.com/jolix/WireframeShader/wiki#bumped-diffuse)
   * [VR](https://github.com/jolix/WireframeShader/wiki#vr)
   * [Projector](https://github.com/jolix/WireframeShader/wiki#projector)
 * [Property Documentation](https://github.com/jolix/WireframeShader/wiki#property-documentation)
