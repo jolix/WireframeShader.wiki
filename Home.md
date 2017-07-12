@@ -21,9 +21,12 @@ Latest online documentation: https://github.com/jolix/WireframeShader/wiki
 ### Unlit
 The Unlit shader, as the name suggests, is not affected by lights at all. PBR properties like smoothness, emission and metallic are disabled.
 
+### Bumped Diffuse
+Diffuse computes a simple (Lambertian) lighting model. The lighting on the surface decreases as the angle between it and the light decreases. The lighting depends only on this angle, and does not change as the camera moves or rotates around.
+
 ### VR
 All Wireframe Shaders support VR, because they are based on Unity's built-in shaders. 
-When performance is important, it is recommended to disable the _Glow_ and _Fade_ features.
+When performance is important, consider disabling the _Glow_ and _Fade_ features and using the _Unlit_ or _Bumped Diffuse_ shader.
 
 ### Projector
 Add a [projector](https://docs.unity3d.com/Manual/class-Projector.html) to your scene. Create a projector material and apply it to the projector. The **Mask** property defines the projector cookie.
