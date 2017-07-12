@@ -13,7 +13,7 @@ Latest online documentation: https://github.com/jolix/WireframeShader/wiki
 
 1. Create a new material and select a Wireframe Shader. 
      
-      ![create](http://i.imgur.com/6y0YOIr.png)
+      ![create](http://i.imgur.com/vwPoXFQ.png)
 
 2. Apply the material to a Renderer.
 3. Adjust the material properties to your liking.
